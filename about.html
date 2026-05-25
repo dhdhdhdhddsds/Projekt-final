@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - FKFootKit</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        .nav-btn {
+            position: relative;
+            overflow: hidden;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            cursor: pointer;
+        }
+        .nav-btn::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            border-radius: inherit;
+            background: radial-gradient(circle at center, rgba(255,255,255,0.3) 0%, transparent 70%);
+            opacity: 0;
+            transition: opacity 0.4s;
+        }
+        .nav-btn:hover::after {
+            opacity: 1;
+        }
+        .nav-btn:active {
+            transform: scale(0.92);
+        }
+        .nav-btn:hover {
+            animation: pulse-ring 1.2s ease-in-out infinite;
+        }
+
+        @keyframes pulse-ring {
+            0% { box-shadow: 0 0 0 0 rgba(34,197,94,0.5); }
+            70% { box-shadow: 0 0 0 10px rgba(34,197,94,0); }
+            100% { box-shadow: 0 0 0 0 rgba(34,197,94,0); }
+        }
+    </style>
+</head>
+
+<body class="bg-black text-white font-mono">
+    <nav class="flex px-8 py-5 justify-between items-center text-white font-mono border-b border-gray-800">
+        <div class="text-4xl font-bold flex">
+            <p class="text-black">
+            <div class="text-green-600">FK</div>FootKit</p>
+        </div>
+        <div class="flex gap-8 text-gray-400">
+            <a href="./index.html" class="hover:text-green-500 transition-colors">Home</a>
+            <a href="./Shop.html" class="hover:text-green-500 transition-colors">Shop</a>
+            <a href="./about.html" class="hover:text-green-500 transition-colors text-green-500">About</a>
+            <a href="./contact.html" class="hover:text-green-500 transition-colors">Contact</a>
+            <a href="./Info.html" class="hover:text-green-500 transition-colors">Info</a>
+        </div>
+        <div class="rounded-xl flex gap-4">
+            <a href="./Shop.html" class="nav-btn bg-gray-800 text-white px-4 py-2 rounded-xl hover:bg-green-600 transition-all inline-block">Search</a>
+            <a href="./Favourited.html" class="nav-btn bg-gray-800 text-white px-4 py-2 rounded-xl hover:bg-green-600 transition-all inline-block">Favourited</a>
+            <a href="./cart.html" class="nav-btn bg-gray-800 text-white px-4 py-2 rounded-xl hover:bg-green-600 transition-all inline-block">Cart</a>
+            <a href="./account.html" class="nav-btn bg-gray-800 text-white px-4 py-2 rounded-xl hover:bg-green-600 transition-all inline-block">Account</a>
+        </div>
+    </nav>
+
+    <div class="max-w-5xl mx-auto px-8 py-16">
+        <div class="text-center mb-16">
+            <p class="bg-green-600 inline-block px-4 py-1.5 rounded-full text-sm mb-6">Our Story</p>
+            <h1 class="text-5xl font-bold mb-4">The <span class="text-green-500">FKFootKit</span> Journey</h1>
+            <p class="text-gray-400 text-lg max-w-2xl mx-auto">From a small garage startup to a trusted name in premium football gear — this is how we made it.</p>
+        </div>
+
+        <div class="space-y-20">
+            <div class="flex flex-col md:flex-row items-center gap-10">
+                <div class="md:w-1/2">
+                    <p class="text-green-500 font-bold text-sm tracking-widest">2018 — The Beginning</p>
+                    <h2 class="text-3xl font-bold mt-2 mb-4">A Dream Born on the Pitch</h2>
+                    <p class="text-gray-400 leading-relaxed">FKFootKit started in a small garage with just three people and a shared belief — that every player deserves access to high-quality football gear without breaking the bank. The founders had grown tired of overpriced, hard-to-find equipment and decided to build a better way. With only a laptop, a phone, and a few connections in the sports industry, the first order was placed: 50 pairs of boots shipped to friends and local clubs.</p>
+                </div>
+                <div class="md:w-1/2 bg-gray-900 rounded-2xl p-8 border border-gray-800">
+                    <div class="text-6xl text-green-500 font-bold">50</div>
+                    <p class="text-gray-400 mt-2">pairs of boots — our very first inventory</p>
+                    <div class="mt-6 h-2 bg-gray-800 rounded-full overflow-hidden">
+                        <div class="h-full w-1/5 bg-green-500 rounded-full"></div>
+                    </div>
+                    <p class="text-gray-500 text-sm mt-2">0 → 50 boots in month one</p>
+                </div>
+            </div>
+
+            <div class="flex flex-col md:flex-row-reverse items-center gap-10">
+                <div class="md:w-1/2">
+                    <p class="text-green-500 font-bold text-sm tracking-widest">2020 — The Breakthrough</p>
+                    <h2 class="text-3xl font-bold mt-2 mb-4">Scaling Through the Storm</h2>
+                    <p class="text-gray-400 leading-relaxed">When the world stopped, football didn't. While major retailers struggled with supply chains, we doubled down on local partnerships and direct relationships with manufacturers. Our customer-first approach — free shipping, easy returns, and personal support — turned first-time buyers into loyal fans. By the end of 2020, FKFootKit had served over 5,000 customers and expanded to 200+ products.</p>
+                </div>
+                <div class="md:w-1/2 bg-gray-900 rounded-2xl p-8 border border-gray-800">
+                    <div class="text-6xl text-green-500 font-bold">5K+</div>
+                    <p class="text-gray-400 mt-2">customers served in our breakthrough year</p>
+                    <div class="mt-6 h-2 bg-gray-800 rounded-full overflow-hidden">
+                        <div class="h-full w-3/5 bg-green-500 rounded-full"></div>
+                    </div>
+                    <p class="text-gray-500 text-sm mt-2">200+ products in stock</p>
+                </div>
+            </div>
+
+            <div class="flex flex-col md:flex-row items-center gap-10">
+                <div class="md:w-1/2">
+                    <p class="text-green-500 font-bold text-sm tracking-widest">2023 — Going National</p>
+                    <h2 class="text-3xl font-bold mt-2 mb-4">From Local to National</h2>
+                    <p class="text-gray-400 leading-relaxed">With a warehouse, a dedicated team of 12, and partnerships with Nike, Adidas, and Puma, FKFootKit became a go-to destination for football gear across the country. We launched our signature "FootKit Guarantee" — every product verified for authenticity, backed by a 30-day no-questions-asked return policy. Our social community grew to over 50,000 followers, and we started sponsoring local youth clubs.</p>
+                </div>
+                <div class="md:w-1/2 bg-gray-900 rounded-2xl p-8 border border-gray-800">
+                    <div class="text-6xl text-green-500 font-bold">50K</div>
+                    <p class="text-gray-400 mt-2">strong community across social platforms</p>
+                    <div class="mt-6 h-2 bg-gray-800 rounded-full overflow-hidden">
+                        <div class="h-full w-4/5 bg-green-500 rounded-full"></div>
+                    </div>
+                    <p class="text-gray-500 text-sm mt-2">12 team members and growing</p>
+                </div>
+            </div>
+
+            <div class="flex flex-col md:flex-row-reverse items-center gap-10">
+                <div class="md:w-1/2">
+                    <p class="text-green-500 font-bold text-sm tracking-widest">2026 & Beyond</p>
+                    <h2 class="text-3xl font-bold mt-2 mb-4">The Future of Football Gear</h2>
+                    <p class="text-gray-400 leading-relaxed">Today, FKFootKit is more than a store — it's a community of players, coaches, and fans who share a passion for the beautiful game. We continue to expand our catalog, improve our service, and give back to the sport that made us. Our mission remains the same: equip every player with the best gear, at fair prices, delivered with care. The next goal? International shipping and our own signature product line.</p>
+                </div>
+                <div class="md:w-1/2 bg-gray-900 rounded-2xl p-8 border border-gray-800">
+                    <div class="text-6xl text-green-500 font-bold">10K+</div>
+                    <p class="text-gray-400 mt-2">happy customers and counting</p>
+                    <div class="mt-6 h-2 bg-gray-800 rounded-full overflow-hidden">
+                        <div class="h-full w-full bg-green-500 rounded-full"></div>
+                    </div>
+                    <p class="text-gray-500 text-sm mt-2">500+ premium products available</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-20 bg-gray-900 rounded-2xl p-10 border border-gray-800 text-center">
+            <h2 class="text-3xl font-bold mb-4">Why FKFootKit?</h2>
+            <p class="text-gray-400 max-w-3xl mx-auto mb-8">Because we live and breathe football. Every product in our catalog is hand-picked, every order is handled with care, and every customer is part of the FKFootKit family. We don't just sell gear — we help you play your best.</p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-left">
+                <div class="bg-black rounded-xl p-6 border border-gray-800">
+                    <div class="w-12 h-12 bg-green-600/20 rounded-lg flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6 text-green-500" fill="currentColor" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+                    </div>
+                    <h3 class="text-lg font-bold mb-2">Authentic Products</h3>
+                    <p class="text-gray-400 text-sm">Every item is verified genuine. No fakes, no shortcuts.</p>
+                </div>
+                <div class="bg-black rounded-xl p-6 border border-gray-800">
+                    <div class="w-12 h-12 bg-green-600/20 rounded-lg flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6 text-green-500" fill="currentColor" viewBox="0 0 24 24"><path d="M5 8h14M5 8a2 2 0 110-4h14a2 2 0 110 4M5 8v10a2 2 0 002 2h10a2 2 0 002-2V8m-9 4h4"/></svg>
+                    </div>
+                    <h3 class="text-lg font-bold mb-2">Fast Delivery</h3>
+                    <p class="text-gray-400 text-sm">Free shipping on orders over $100. Delivered in 2-5 days.</p>
+                </div>
+                <div class="bg-black rounded-xl p-6 border border-gray-800">
+                    <div class="w-12 h-12 bg-green-600/20 rounded-lg flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6 text-green-500" fill="currentColor" viewBox="0 0 24 24"><path d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/></svg>
+                    </div>
+                    <h3 class="text-lg font-bold mb-2">Easy Returns</h3>
+                    <p class="text-gray-400 text-sm">30-day hassle-free returns. No questions asked.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-16 text-center">
+            <a href="./Shop.html" class="inline-block bg-green-600 px-8 py-4 rounded-full text-white font-semibold hover:bg-green-500 transition-all duration-300 hover:shadow-lg hover:shadow-green-500/30">Shop Our Collection</a>
+        </div>
+    </div>
+
+    <div class="border-t border-gray-800 mt-16">
+        <div class="max-w-5xl mx-auto px-8 py-8 text-center text-gray-500 text-sm">
+            &copy; 2026 FKFootKit. All rights reserved. Made for the love of football.
+        </div>
+    </div>
+</body>
+
+</html>

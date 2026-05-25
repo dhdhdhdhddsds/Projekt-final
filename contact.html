@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - FKFootKit</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        .nav-btn {
+            position: relative;
+            overflow: hidden;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            cursor: pointer;
+        }
+        .nav-btn::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            border-radius: inherit;
+            background: radial-gradient(circle at center, rgba(255,255,255,0.3) 0%, transparent 70%);
+            opacity: 0;
+            transition: opacity 0.4s;
+        }
+        .nav-btn:hover::after {
+            opacity: 1;
+        }
+        .nav-btn:active {
+            transform: scale(0.92);
+        }
+        .nav-btn:hover {
+            animation: pulse-ring 1.2s ease-in-out infinite;
+        }
+
+        @keyframes pulse-ring {
+            0% { box-shadow: 0 0 0 0 rgba(34,197,94,0.5); }
+            70% { box-shadow: 0 0 0 10px rgba(34,197,94,0); }
+            100% { box-shadow: 0 0 0 0 rgba(34,197,94,0); }
+        }
+    </style>
+</head>
+<body class="bg-black text-white font-mono">
+    <nav class="flex px-8 py-5 justify-between items-center text-white font-mono border-b border-gray-800">
+        <div class="text-4xl font-bold flex">
+            <p class="text-black">
+            <div class="text-green-600">FK</div>FootKit</p>
+        </div>
+        <div class="flex gap-8 text-gray-400">
+            <a href="./index.html" class="hover:text-green-500 transition-colors">Home</a>
+            <a href="./Shop.html" class="hover:text-green-500 transition-colors">Shop</a>
+            <a href="./about.html" class="hover:text-green-500 transition-colors">About</a>
+            <a href="./contact.html" class="hover:text-green-500 transition-colors text-green-500">Contact</a>
+            <a href="./Info.html" class="hover:text-green-500 transition-colors">Info</a>
+        </div>
+        <div class="rounded-xl flex gap-4">
+            <a href="./Shop.html" class="nav-btn bg-gray-800 text-white px-4 py-2 rounded-xl hover:bg-green-600 transition-all inline-block">Search</a>
+            <a href="./Favourited.html" class="nav-btn bg-gray-800 text-white px-4 py-2 rounded-xl hover:bg-green-600 transition-all inline-block">Favourited</a>
+            <a href="./cart.html" class="nav-btn bg-gray-800 text-white px-4 py-2 rounded-xl hover:bg-green-600 transition-all inline-block">Cart</a>
+            <a href="./account.html" class="nav-btn bg-gray-800 text-white px-4 py-2 rounded-xl hover:bg-green-600 transition-all inline-block">Account</a>
+        </div>
+    </nav>
+
+    <div class="max-w-5xl mx-auto px-8 py-16">
+        <div class="text-center mb-16">
+            <p class="bg-green-600 inline-block px-4 py-1.5 rounded-full text-sm mb-6">Get in Touch</p>
+            <h1 class="text-5xl font-bold mb-4">Contact <span class="text-green-500">FKFootKit</span></h1>
+            <p class="text-gray-400 text-lg max-w-2xl mx-auto">Have a question, issue, or just want to talk football? We'd love to hear from you.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+            <div>
+                <h2 class="text-2xl font-bold mb-6">Send Us a Message</h2>
+                <form class="space-y-5">
+                    <div>
+                        <label class="block text-gray-400 text-sm mb-2">Your Name</label>
+                        <input type="text" class="w-full bg-gray-900 border border-gray-800 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-green-500 transition-colors" placeholder="John Doe">
+                    </div>
+                    <div>
+                        <label class="block text-gray-400 text-sm mb-2">Email Address</label>
+                        <input type="email" class="w-full bg-gray-900 border border-gray-800 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-green-500 transition-colors" placeholder="john@example.com">
+                    </div>
+                    <div>
+                        <label class="block text-gray-400 text-sm mb-2">Subject</label>
+                        <input type="text" class="w-full bg-gray-900 border border-gray-800 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-green-500 transition-colors" placeholder="Order Issue">
+                    </div>
+                    <div>
+                        <label class="block text-gray-400 text-sm mb-2">Message</label>
+                        <textarea rows="5" class="w-full bg-gray-900 border border-gray-800 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-green-500 transition-colors" placeholder="Tell us how we can help..."></textarea>
+                    </div>
+                    <button class="bg-green-600 px-8 py-3 rounded-full text-white font-semibold hover:bg-green-500 transition-all duration-300 hover:shadow-lg hover:shadow-green-500/30">Send Message</button>
+                </form>
+            </div>
+
+            <div>
+                <h2 class="text-2xl font-bold mb-6">Contact Information</h2>
+                <div class="space-y-6">
+                    <div class="flex items-start gap-4 bg-gray-900 rounded-xl p-5 border border-gray-800">
+                        <div class="w-12 h-12 bg-green-600/20 rounded-lg flex items-center justify-center flex-shrink-0">
+                            <svg class="w-6 h-6 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                        </div>
+                        <div>
+                            <h3 class="font-bold">Email</h3>
+                            <p class="text-gray-400 text-sm mt-1">support@fkfootkit.com</p>
+                            <p class="text-gray-400 text-sm">orders@fkfootkit.com</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-4 bg-gray-900 rounded-xl p-5 border border-gray-800">
+                        <div class="w-12 h-12 bg-green-600/20 rounded-lg flex items-center justify-center flex-shrink-0">
+                            <svg class="w-6 h-6 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                        </div>
+                        <div>
+                            <h3 class="font-bold">Phone</h3>
+                            <p class="text-gray-400 text-sm mt-1">+1 (555) 123-4567</p>
+                            <p class="text-gray-400 text-sm">Mon-Fri, 9AM-6PM</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-4 bg-gray-900 rounded-xl p-5 border border-gray-800">
+                        <div class="w-12 h-12 bg-green-600/20 rounded-lg flex items-center justify-center flex-shrink-0">
+                            <svg class="w-6 h-6 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                        </div>
+                        <div>
+                            <h3 class="font-bold">Location</h3>
+                            <p class="text-gray-400 text-sm mt-1">123 Football Lane</p>
+                            <p class="text-gray-400 text-sm">Suite 200, Sports City</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-4 bg-gray-900 rounded-xl p-5 border border-gray-800">
+                        <div class="w-12 h-12 bg-green-600/20 rounded-lg flex items-center justify-center flex-shrink-0">
+                            <svg class="w-6 h-6 text-green-500" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
+                        </div>
+                        <div>
+                            <h3 class="font-bold">Social Media</h3>
+                            <div class="flex gap-4 mt-2">
+                                <a href="#" class="text-gray-400 hover:text-green-500 transition-colors">Instagram</a>
+                                <a href="#" class="text-gray-400 hover:text-green-500 transition-colors">Twitter</a>
+                                <a href="#" class="text-gray-400 hover:text-green-500 transition-colors">Facebook</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-20 bg-gray-900 rounded-2xl p-10 border border-gray-800">
+            <h2 class="text-2xl font-bold mb-6 text-center">Frequently Asked Questions</h2>
+            <div class="space-y-4 max-w-3xl mx-auto">
+                <div class="bg-black rounded-xl p-5 border border-gray-800">
+                    <h3 class="font-bold text-green-500">How long does shipping take?</h3>
+                    <p class="text-gray-400 text-sm mt-2">Standard shipping takes 3-5 business days. Express shipping is available for 1-2 business days.</p>
+                </div>
+                <div class="bg-black rounded-xl p-5 border border-gray-800">
+                    <h3 class="font-bold text-green-500">What is your return policy?</h3>
+                    <p class="text-gray-400 text-sm mt-2">We offer a 30-day hassle-free return policy. Items must be unused and in original packaging.</p>
+                </div>
+                <div class="bg-black rounded-xl p-5 border border-gray-800">
+                    <h3 class="font-bold text-green-500">Do you ship internationally?</h3>
+                    <p class="text-gray-400 text-sm mt-2">Yes, we ship to over 50 countries worldwide. International shipping takes 7-14 business days.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="border-t border-gray-800 mt-16">
+        <div class="max-w-5xl mx-auto px-8 py-8 text-center text-gray-500 text-sm">
+            &copy; 2026 FKFootKit. All rights reserved.
+        </div>
+    </div>
+</body>
+</html>

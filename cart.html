@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart - FKFootKit</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        .nav-btn {
+            position: relative;
+            overflow: hidden;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            cursor: pointer;
+        }
+        .nav-btn::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            border-radius: inherit;
+            background: radial-gradient(circle at center, rgba(255,255,255,0.3) 0%, transparent 70%);
+            opacity: 0;
+            transition: opacity 0.4s;
+        }
+        .nav-btn:hover::after {
+            opacity: 1;
+        }
+        .nav-btn:active {
+            transform: scale(0.92);
+        }
+        .nav-btn:hover {
+            animation: pulse-ring 1.2s ease-in-out infinite;
+        }
+
+        @keyframes pulse-ring {
+            0% { box-shadow: 0 0 0 0 rgba(34,197,94,0.5); }
+            70% { box-shadow: 0 0 0 10px rgba(34,197,94,0); }
+            100% { box-shadow: 0 0 0 0 rgba(34,197,94,0); }
+        }
+    </style>
+</head>
+<body class="bg-black text-white font-mono">
+    <nav class="flex px-8 py-5 justify-between items-center text-white font-mono border-b border-gray-800">
+        <div class="text-4xl font-bold flex">
+            <p class="text-black">
+            <div class="text-green-600">FK</div>FootKit</p>
+        </div>
+        <div class="flex gap-8 text-gray-400">
+            <a href="./index.html" class="hover:text-green-500 transition-colors">Home</a>
+            <a href="./Shop.html" class="hover:text-green-500 transition-colors">Shop</a>
+            <a href="./about.html" class="hover:text-green-500 transition-colors">About</a>
+            <a href="./contact.html" class="hover:text-green-500 transition-colors">Contact</a>
+            <a href="./Info.html" class="hover:text-green-500 transition-colors">Info</a>
+        </div>
+        <div class="rounded-xl flex gap-4">
+            <a href="./Shop.html" class="nav-btn bg-gray-800 text-white px-4 py-2 rounded-xl hover:bg-green-600 transition-all inline-block">Search</a>
+            <a href="./Favourited.html" class="nav-btn bg-gray-800 text-white px-4 py-2 rounded-xl hover:bg-green-600 transition-all inline-block">Favourited</a>
+            <a href="./cart.html" class="nav-btn bg-gray-800 text-white px-4 py-2 rounded-xl hover:bg-green-600 transition-all inline-block">Cart</a>
+            <a href="./account.html" class="nav-btn bg-gray-800 text-white px-4 py-2 rounded-xl hover:bg-green-600 transition-all inline-block">Account</a>
+        </div>
+    </nav>
+
+    <div class="max-w-7xl mx-auto px-8 py-12">
+        <div class="flex justify-between items-end mb-8">
+            <div>
+                <h1 class="text-4xl font-bold">Shopping Cart</h1>
+                <p class="text-gray-400 mt-2">6 items in your cart</p>
+            </div>
+            <a href="./Shop.html" class="text-green-500 hover:text-green-400 text-sm">Continue Shopping →</a>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            <div class="lg:col-span-2 space-y-4">
+                <div class="bg-gray-900 rounded-xl p-4 border border-gray-800 flex items-center gap-4">
+                    <div class="w-24 h-24 bg-gray-800 rounded-lg overflow-hidden flex-shrink-0">
+                        <img src="./assests/barcelona.png" alt="Barcelona Jersey" class="w-full h-full object-cover">
+                    </div>
+                    <div class="flex-1 min-w-0">
+                        <h3 class="font-bold">Barcelona 2026 Home Kit</h3>
+                        <p class="text-gray-400 text-sm">Size: M | Quantity: 1</p>
+                        <div class="flex items-center gap-3 mt-2">
+                            <span class="text-green-500 font-bold">$89.99</span>
+                            <span class="text-gray-500 line-through text-sm">$119.99</span>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <div class="flex items-center border border-gray-700 rounded-lg">
+                            <button class="px-3 py-1 text-gray-400 hover:text-white transition-colors">−</button>
+                            <span class="px-3 py-1 text-white border-x border-gray-700">1</span>
+                            <button class="px-3 py-1 text-gray-400 hover:text-white transition-colors">+</button>
+                        </div>
+                        <button class="text-gray-500 hover:text-red-500 transition-colors">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/></svg>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="bg-gray-900 rounded-xl p-4 border border-gray-800 flex items-center gap-4">
+                    <div class="w-24 h-24 bg-gray-800 rounded-lg overflow-hidden flex-shrink-0">
+                        <img src="./assests/Boots.png" alt="Adidas Boots" class="w-full h-full object-cover">
+                    </div>
+                    <div class="flex-1 min-w-0">
+                        <h3 class="font-bold">Adidas X Speedportal</h3>
+                        <p class="text-gray-400 text-sm">Size: 9.5 | Quantity: 1</p>
+                        <div class="flex items-center gap-3 mt-2">
+                            <span class="text-green-500 font-bold">$149.99</span>
+                            <span class="text-gray-500 line-through text-sm">$199.99</span>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <div class="flex items-center border border-gray-700 rounded-lg">
+                            <button class="px-3 py-1 text-gray-400 hover:text-white transition-colors">−</button>
+                            <span class="px-3 py-1 text-white border-x border-gray-700">1</span>
+                            <button class="px-3 py-1 text-gray-400 hover:text-white transition-colors">+</button>
+                        </div>
+                        <button class="text-gray-500 hover:text-red-500 transition-colors">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/></svg>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="bg-gray-900 rounded-xl p-4 border border-gray-800 flex items-center gap-4">
+                    <div class="w-24 h-24 bg-gray-800 rounded-lg overflow-hidden flex-shrink-0">
+                        <img src="./assests/gloves.webp" alt="Goalkeeper Gloves" class="w-full h-full object-cover">
+                    </div>
+                    <div class="flex-1 min-w-0">
+                        <h3 class="font-bold">Pro Goalkeeper Gloves</h3>
+                        <p class="text-gray-400 text-sm">Size: L | Quantity: 2</p>
+                        <div class="flex items-center gap-3 mt-2">
+                            <span class="text-green-500 font-bold">$24.99</span>
+                            <span class="text-gray-500 line-through text-sm">$41.99</span>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <div class="flex items-center border border-gray-700 rounded-lg">
+                            <button class="px-3 py-1 text-gray-400 hover:text-white transition-colors">−</button>
+                            <span class="px-3 py-1 text-white border-x border-gray-700">2</span>
+                            <button class="px-3 py-1 text-gray-400 hover:text-white transition-colors">+</button>
+                        </div>
+                        <button class="text-gray-500 hover:text-red-500 transition-colors">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/></svg>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="bg-gray-900 rounded-xl p-4 border border-gray-800 flex items-center gap-4">
+                    <div class="w-24 h-24 bg-gray-800 rounded-lg overflow-hidden flex-shrink-0">
+                        <img src="./assests/shin-guards.webp" alt="Shin Guards" class="w-full h-full object-cover">
+                    </div>
+                    <div class="flex-1 min-w-0">
+                        <h3 class="font-bold">Nike Shin Guards Pro</h3>
+                        <p class="text-gray-400 text-sm">Size: S | Quantity: 1</p>
+                        <div class="flex items-center gap-3 mt-2">
+                            <span class="text-green-500 font-bold">$19.99</span>
+                            <span class="text-gray-500 line-through text-sm">$30.99</span>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <div class="flex items-center border border-gray-700 rounded-lg">
+                            <button class="px-3 py-1 text-gray-400 hover:text-white transition-colors">−</button>
+                            <span class="px-3 py-1 text-white border-x border-gray-700">1</span>
+                            <button class="px-3 py-1 text-gray-400 hover:text-white transition-colors">+</button>
+                        </div>
+                        <button class="text-gray-500 hover:text-red-500 transition-colors">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/></svg>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="bg-gray-900 rounded-xl p-4 border border-gray-800 flex items-center gap-4">
+                    <div class="w-24 h-24 bg-gray-800 rounded-lg overflow-hidden flex-shrink-0">
+                        <img src="./assests/nike socks.jpg" alt="Socks" class="w-full h-full object-cover">
+                    </div>
+                    <div class="flex-1 min-w-0">
+                        <h3 class="font-bold">Performance Socks Pack (3-Pack)</h3>
+                        <p class="text-gray-400 text-sm">Size: One Size | Quantity: 1</p>
+                        <div class="flex items-center gap-3 mt-2">
+                            <span class="text-green-500 font-bold">$11.99</span>
+                            <span class="text-gray-500 line-through text-sm">$21.99</span>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <div class="flex items-center border border-gray-700 rounded-lg">
+                            <button class="px-3 py-1 text-gray-400 hover:text-white transition-colors">−</button>
+                            <span class="px-3 py-1 text-white border-x border-gray-700">1</span>
+                            <button class="px-3 py-1 text-gray-400 hover:text-white transition-colors">+</button>
+                        </div>
+                        <button class="text-gray-500 hover:text-red-500 transition-colors">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/></svg>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="bg-gray-900 rounded-xl p-4 border border-gray-800 flex items-center gap-4">
+                    <div class="w-24 h-24 bg-gray-800 rounded-lg overflow-hidden flex-shrink-0">
+                        <img src="./assests/phantom-gt2-club-fg-mg.avif" alt="Nike Phantom" class="w-full h-full object-cover">
+                    </div>
+                    <div class="flex-1 min-w-0">
+                        <h3 class="font-bold">Nike Phantom GT2 Club</h3>
+                        <p class="text-gray-400 text-sm">Size: 10 | Quantity: 1</p>
+                        <div class="flex items-center gap-3 mt-2">
+                            <span class="text-green-500 font-bold">$89.99</span>
+                            <span class="text-gray-500 line-through text-sm">$129.99</span>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <div class="flex items-center border border-gray-700 rounded-lg">
+                            <button class="px-3 py-1 text-gray-400 hover:text-white transition-colors">−</button>
+                            <span class="px-3 py-1 text-white border-x border-gray-700">1</span>
+                            <button class="px-3 py-1 text-gray-400 hover:text-white transition-colors">+</button>
+                        </div>
+                        <button class="text-gray-500 hover:text-red-500 transition-colors">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-gray-900 rounded-xl p-6 border border-gray-800 h-fit">
+                <h2 class="text-xl font-bold mb-6">Order Summary</h2>
+                <div class="space-y-3 text-sm">
+                    <div class="flex justify-between text-gray-400">
+                        <span>Subtotal (6 items)</span>
+                        <span>$386.94</span>
+                    </div>
+                    <div class="flex justify-between text-gray-400">
+                        <span>Shipping</span>
+                        <span class="text-green-500">Free</span>
+                    </div>
+                    <div class="flex justify-between text-gray-400">
+                        <span>Discount</span>
+                        <span class="text-red-500">−$98.97</span>
+                    </div>
+                    <div class="border-t border-gray-800 pt-3 flex justify-between font-bold text-lg">
+                        <span>Total</span>
+                        <span class="text-green-500">$287.97</span>
+                    </div>
+                </div>
+                <button class="w-full bg-green-600 hover:bg-green-500 text-white py-3 rounded-xl font-semibold mt-6 transition-all duration-300 hover:shadow-lg hover:shadow-green-500/20">Proceed to Checkout</button>
+                <div class="mt-4 flex justify-center gap-2 text-gray-500 text-xs">
+                    <span class="bg-gray-800 px-2 py-1 rounded">Visa</span>
+                    <span class="bg-gray-800 px-2 py-1 rounded">MC</span>
+                    <span class="bg-gray-800 px-2 py-1 rounded">Amex</span>
+                    <span class="bg-gray-800 px-2 py-1 rounded">PayPal</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-gray-900 border-t border-gray-800 mt-16">
+        <div class="max-w-7xl mx-auto px-8 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="text-2xl font-bold flex mb-4">
+                        <span class="text-black">FK</span><span class="text-green-600">FootKit</span>
+                    </div>
+                    <p class="text-gray-400 text-sm">Your trusted source for premium football gear. Quality products from top brands.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Shop</h4>
+                    <ul class="space-y-2 text-gray-400 text-sm">
+                        <li><a href="./Shop.html" class="hover:text-green-500">Jerseys</a></li>
+                        <li><a href="./Shop.html" class="hover:text-green-500">Boots</a></li>
+                        <li><a href="./Shop.html" class="hover:text-green-500">Equipment</a></li>
+                        <li><a href="#" class="hover:text-green-500">Sale</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Support</h4>
+                    <ul class="space-y-2 text-gray-400 text-sm">
+                        <li><a href="./contact.html" class="hover:text-green-500">Contact Us</a></li>
+                        <li><a href="./Info.html" class="hover:text-green-500">Shipping Info</a></li>
+                        <li><a href="#" class="hover:text-green-500">Returns</a></li>
+                        <li><a href="#" class="hover:text-green-500">FAQ</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Newsletter</h4>
+                    <p class="text-gray-400 text-sm mb-4">Get updates on new products and sales.</p>
+                    <div class="flex">
+                        <input type="email" placeholder="Your email" class="bg-gray-800 border border-gray-700 rounded-l-lg px-4 py-2 text-white text-sm flex-1 focus:outline-none focus:border-green-500">
+                        <button class="bg-green-600 hover:bg-green-500 px-4 py-2 rounded-r-lg font-semibold transition-colors">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-500 text-sm">
+                &copy; 2026 FootKit. All rights reserved.
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

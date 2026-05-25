@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Info - FKFootKit</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        .nav-btn {
+            position: relative;
+            overflow: hidden;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            cursor: pointer;
+        }
+        .nav-btn::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            border-radius: inherit;
+            background: radial-gradient(circle at center, rgba(255,255,255,0.3) 0%, transparent 70%);
+            opacity: 0;
+            transition: opacity 0.4s;
+        }
+        .nav-btn:hover::after {
+            opacity: 1;
+        }
+        .nav-btn:active {
+            transform: scale(0.92);
+        }
+        .nav-btn:hover {
+            animation: pulse-ring 1.2s ease-in-out infinite;
+        }
+
+        @keyframes pulse-ring {
+            0% { box-shadow: 0 0 0 0 rgba(34,197,94,0.5); }
+            70% { box-shadow: 0 0 0 10px rgba(34,197,94,0); }
+            100% { box-shadow: 0 0 0 0 rgba(34,197,94,0); }
+        }
+    </style>
+</head>
+
+<body class="bg-black text-white font-mono">
+    <nav class="flex px-8 py-5 justify-between items-center text-white font-mono border-b border-gray-800">
+        <div class="text-4xl font-bold flex">
+            <p class="text-black">
+            <div class="text-green-600">FK</div>FootKit</p>
+        </div>
+        <div class="flex gap-8 text-gray-400">
+            <a href="./index.html" class="hover:text-green-500 transition-colors">Home</a>
+            <a href="./Shop.html" class="hover:text-green-500 transition-colors">Shop</a>
+            <a href="./about.html" class="hover:text-green-500 transition-colors">About</a>
+            <a href="./contact.html" class="hover:text-green-500 transition-colors">Contact</a>
+            <a href="./Info.html" class="hover:text-green-500 transition-colors text-green-500">Info</a>
+        </div>
+        <div class="rounded-xl flex gap-4">
+            <a href="./Shop.html" class="nav-btn bg-gray-800 text-white px-4 py-2 rounded-xl hover:bg-green-600 transition-all inline-block">Search</a>
+            <a href="./Favourited.html" class="nav-btn bg-gray-800 text-white px-4 py-2 rounded-xl hover:bg-green-600 transition-all inline-block">Favourited</a>
+            <a href="./cart.html" class="nav-btn bg-gray-800 text-white px-4 py-2 rounded-xl hover:bg-green-600 transition-all inline-block">Cart</a>
+            <a href="./account.html" class="nav-btn bg-gray-800 text-white px-4 py-2 rounded-xl hover:bg-green-600 transition-all inline-block">Account</a>
+        </div>
+    </nav>
+
+    <div class="max-w-5xl mx-auto px-8 py-16">
+        <div class="text-center mb-16">
+            <p class="bg-green-600 inline-block px-4 py-1.5 rounded-full text-sm mb-6">Website Info</p>
+            <h1 class="text-5xl font-bold mb-4">Everything You Need to <span class="text-green-500">Know</span></h1>
+            <p class="text-gray-400 text-lg max-w-2xl mx-auto">Find all the details about shipping, returns, payments, and how FKFootKit works.</p>
+        </div>
+
+        <div class="space-y-8">
+            <div class="bg-gray-900 rounded-2xl p-8 border border-gray-800">
+                <div class="flex items-center gap-4 mb-4">
+                    <div class="w-12 h-12 bg-green-600/20 rounded-lg flex items-center justify-center">
+                        <svg class="w-6 h-6 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 8h14M5 8a2 2 0 110-4h14a2 2 0 110 4M5 8v10a2 2 0 002 2h10a2 2 0 002-2V8m-9 4h4"/></svg>
+                    </div>
+                    <h2 class="text-2xl font-bold">Shipping Information</h2>
+                </div>
+                <div class="space-y-4 text-gray-400 ml-16">
+                    <div class="bg-black rounded-xl p-5 border border-gray-800">
+                        <h3 class="text-green-500 font-bold mb-2">Delivery Times</h3>
+                        <p>Standard shipping: 3-5 business days<br>Express shipping: 1-2 business days<br>International: 7-14 business days</p>
+                    </div>
+                    <div class="bg-black rounded-xl p-5 border border-gray-800">
+                        <h3 class="text-green-500 font-bold mb-2">Shipping Costs</h3>
+                        <p>Free standard shipping on all orders over $100.<br>Express shipping: $12.99 flat rate.<br>International shipping rates calculated at checkout.</p>
+                    </div>
+                    <div class="bg-black rounded-xl p-5 border border-gray-800">
+                        <h3 class="text-green-500 font-bold mb-2">Tracking</h3>
+                        <p>All orders include free tracking. You'll receive a tracking number via email once your order ships.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-gray-900 rounded-2xl p-8 border border-gray-800">
+                <div class="flex items-center gap-4 mb-4">
+                    <div class="w-12 h-12 bg-green-600/20 rounded-lg flex items-center justify-center">
+                        <svg class="w-6 h-6 text-green-500" fill="currentColor" viewBox="0 0 24 24"><path d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/></svg>
+                    </div>
+                    <h2 class="text-2xl font-bold">Returns & Exchanges</h2>
+                </div>
+                <div class="space-y-4 text-gray-400 ml-16">
+                    <div class="bg-black rounded-xl p-5 border border-gray-800">
+                        <h3 class="text-green-500 font-bold mb-2">Return Policy</h3>
+                        <p>We offer a 30-day hassle-free return policy from the date of delivery. Items must be unused, unworn, and in original packaging with all tags attached.</p>
+                    </div>
+                    <div class="bg-black rounded-xl p-5 border border-gray-800">
+                        <h3 class="text-green-500 font-bold mb-2">How to Return</h3>
+                        <p>Contact our support team at support@fkfootkit.com with your order number. We'll provide a prepaid return label. Once received, refunds are processed within 5-7 business days.</p>
+                    </div>
+                    <div class="bg-black rounded-xl p-5 border border-gray-800">
+                        <h3 class="text-green-500 font-bold mb-2">Exchanges</h3>
+                        <p>For size exchanges, simply place a new order and return the original item for a full refund. This ensures the fastest turnaround.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-gray-900 rounded-2xl p-8 border border-gray-800">
+                <div class="flex items-center gap-4 mb-4">
+                    <div class="w-12 h-12 bg-green-600/20 rounded-lg flex items-center justify-center">
+                        <svg class="w-6 h-6 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                    </div>
+                    <h2 class="text-2xl font-bold">Payment Methods</h2>
+                </div>
+                <div class="space-y-4 text-gray-400 ml-16">
+                    <div class="bg-black rounded-xl p-5 border border-gray-800">
+                        <h3 class="text-green-500 font-bold mb-2">Accepted Payments</h3>
+                        <p>We accept Visa, Mastercard, American Express, PayPal, Apple Pay, and Google Pay. All payments are processed securely through encrypted connections.</p>
+                    </div>
+                    <div class="bg-black rounded-xl p-5 border border-gray-800">
+                        <h3 class="text-green-500 font-bold mb-2">Buy Now, Pay Later</h3>
+                        <p>Select Klarna or Afterpay at checkout to split your purchase into 4 interest-free payments.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-gray-900 rounded-2xl p-8 border border-gray-800">
+                <div class="flex items-center gap-4 mb-4">
+                    <div class="w-12 h-12 bg-green-600/20 rounded-lg flex items-center justify-center">
+                        <svg class="w-6 h-6 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+                    </div>
+                    <h2 class="text-2xl font-bold">Authenticity Guarantee</h2>
+                </div>
+                <div class="space-y-4 text-gray-400 ml-16">
+                    <div class="bg-black rounded-xl p-5 border border-gray-800">
+                        <h3 class="text-green-500 font-bold mb-2">100% Authentic Products</h3>
+                        <p>Every product sold on FKFootKit is 100% genuine. We source directly from official brand distributors and manufacturers. If you ever receive a product you believe is not authentic, we'll refund it in full.</p>
+                    </div>
+                    <div class="bg-black rounded-xl p-5 border border-gray-800">
+                        <h3 class="text-green-500 font-bold mb-2">Brand Partnerships</h3>
+                        <p>We are authorized retailers for Nike, Adidas, Puma, and other top football brands. All products come with full manufacturer warranty.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-gray-900 rounded-2xl p-8 border border-gray-800">
+                <div class="flex items-center gap-4 mb-4">
+                    <div class="w-12 h-12 bg-green-600/20 rounded-lg flex items-center justify-center">
+                        <svg class="w-6 h-6 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                    </div>
+                    <h2 class="text-2xl font-bold">Frequently Asked Questions</h2>
+                </div>
+                <div class="space-y-4 text-gray-400 ml-16">
+                    <div class="bg-black rounded-xl p-5 border border-gray-800">
+                        <h3 class="text-green-500 font-bold mb-2">How do I place an order?</h3>
+                        <p>Browse our Shop, add items to your cart, and proceed to checkout. You can pay as a guest or create an account for faster checkout next time.</p>
+                    </div>
+                    <div class="bg-black rounded-xl p-5 border border-gray-800">
+                        <h3 class="text-green-500 font-bold mb-2">Can I change or cancel my order?</h3>
+                        <p>Orders can be modified or cancelled within 1 hour of placement. Contact us immediately at support@fkfootkit.com with your order number.</p>
+                    </div>
+                    <div class="bg-black rounded-xl p-5 border border-gray-800">
+                        <h3 class="text-green-500 font-bold mb-2">Do you offer discounts for bulk orders?</h3>
+                        <p>Yes! We offer team and bulk discounts for orders of 10+ items. Contact us at orders@fkfootkit.com for a custom quote.</p>
+                    </div>
+                    <div class="bg-black rounded-xl p-5 border border-gray-800">
+                        <h3 class="text-green-500 font-bold mb-2">Is my personal information secure?</h3>
+                        <p>Absolutely. We use industry-standard SSL encryption to protect your data. We never share your information with third parties.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-16 text-center">
+            <p class="text-gray-400 mb-4">Still have questions?</p>
+            <a href="./contact.html" class="inline-block bg-green-600 px-8 py-3 rounded-full text-white font-semibold hover:bg-green-500 transition-all duration-300 hover:shadow-lg hover:shadow-green-500/30">Contact Us</a>
+        </div>
+    </div>
+
+    <div class="border-t border-gray-800 mt-16">
+        <div class="max-w-5xl mx-auto px-8 py-8 text-center text-gray-500 text-sm">
+            &copy; 2026 FKFootKit. All rights reserved.
+        </div>
+    </div>
+</body>
+
+</html>

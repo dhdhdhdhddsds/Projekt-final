@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details - FootKit</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        .nav-btn {
+            position: relative;
+            overflow: hidden;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            cursor: pointer;
+        }
+        .nav-btn::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            border-radius: inherit;
+            background: radial-gradient(circle at center, rgba(255,255,255,0.3) 0%, transparent 70%);
+            opacity: 0;
+            transition: opacity 0.4s;
+        }
+        .nav-btn:hover::after {
+            opacity: 1;
+        }
+        .nav-btn:active {
+            transform: scale(0.92);
+        }
+        .nav-btn:hover {
+            animation: pulse-ring 1.2s ease-in-out infinite;
+        }
+
+        @keyframes pulse-ring {
+            0% { box-shadow: 0 0 0 0 rgba(34,197,94,0.5); }
+            70% { box-shadow: 0 0 0 10px rgba(34,197,94,0); }
+            100% { box-shadow: 0 0 0 0 rgba(34,197,94,0); }
+        }
+    </style>
+</head>
+
+<body class="bg-black text-white font-mono">
+    <nav class="flex px-8 py-5 justify-between items-center text-white font-mono border-b border-gray-800">
+        <div class="text-4xl font-bold flex">
+            <p class="text-black">
+            <div class="text-green-600">FK</div>FootKit</p>
+        </div>
+
+        <div class="flex gap-8 text-gray-400">
+            <a href="./index.html" class="hover:text-green-500 transition-colors">Home</a>
+            <a href="./Shop.html" class="hover:text-green-500 transition-colors">Shop</a>
+            <a href="./about.html" class="hover:text-green-500 transition-colors">About</a>
+            <a href="./contact.html" class="hover:text-green-500 transition-colors">Contact</a>
+            <a href="./Info.html" class="hover:text-green-500 transition-colors">Info</a>
+        </div>
+
+        <div class="rounded-xl flex gap-4">
+            <a href="./Shop.html" class="nav-btn bg-gray-800 text-white px-4 py-2 rounded-xl hover:bg-green-600 transition-all inline-block">Search</a>
+            <a href="./Favourited.html" class="nav-btn bg-gray-800 text-white px-4 py-2 rounded-xl hover:bg-green-600 transition-all inline-block">Favourited</a>
+            <a href="./cart.html" class="nav-btn bg-gray-800 text-white px-4 py-2 rounded-xl hover:bg-green-600 transition-all inline-block">Cart</a>
+            <a href="./account.html" class="nav-btn bg-gray-800 text-white px-4 py-2 rounded-xl hover:bg-green-600 transition-all inline-block">Account</a>
+        </div>
+    </nav>
+
+    <main class="max-w-7xl mx-auto px-8 py-12">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+            <div class="space-y-4">
+                <div class="relative bg-gray-900 rounded-2xl overflow-hidden border border-gray-800 group">
+                    <div class="absolute top-4 left-4 bg-green-600 text-white text-sm font-bold px-3 py-1 rounded-full z-10">Sale -30%</div>
+                    <button class="absolute top-4 right-4 bg-gray-800/80 p-2 rounded-full hover:bg-green-600 transition-colors z-10">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path></svg>
+                    </button>
+                    <img src="./assests/phantom-gt2-club-fg-mg.avif" alt="Nike Phantom GT2" class="w-full h-[500px] object-cover">
+                </div>
+                <div class="flex gap-4">
+                    <button class="w-24 h-24 bg-gray-900 rounded-xl border-2 border-green-500 overflow-hidden">
+                        <img src="./assests/phantom-gt2-club-fg-mg.avif" class="w-full h-full object-cover">
+                    </button>
+                    <button class="w-24 h-24 bg-gray-900 rounded-xl border border-gray-700 hover:border-green-500 overflow-hidden transition-colors">
+                        <img src="./assests/Boots.png" class="w-full h-full object-cover">
+                    </button>
+                    <button class="w-24 h-24 bg-gray-900 rounded-xl border border-gray-700 hover:border-green-500 overflow-hidden transition-colors">
+                        <img src="./assests/gloves.webp" class="w-full h-full object-cover">
+                    </button>
+                </div>
+            </div>
+
+            <div class="space-y-6">
+                <div>
+                    <p class="text-green-500 text-sm mb-2">Nike • Professional Series</p>
+                    <h1 class="text-4xl font-bold">Nike Phantom GT2 Club FG</h1>
+                </div>
+
+                <div class="flex items-center gap-4">
+                    <div class="flex items-center gap-1">
+                        <div class="flex text-yellow-400">★★★★★</div>
+                        <span class="text-gray-400 text-sm">(4.8)</span>
+                    </div>
+                    <span class="text-gray-600">|</span>
+                    <span class="text-gray-400 text-sm">124 reviews</span>
+                    <span class="text-gray-600">|</span>
+                    <span class="text-green-500 text-sm">42 sold</span>
+                </div>
+
+                <div class="flex items-baseline gap-4">
+                    <span class="text-4xl font-bold text-green-500">$89.99</span>
+                    <span class="text-xl text-gray-500 line-through">$129.99</span>
+                    <span class="bg-red-500 text-white text-sm px-2 py-1 rounded-full">-30% OFF</span>
+                </div>
+
+                <p class="text-gray-400">Engineered for precision and power. The Nike Phantom GT2 features an upgraded synthetic upper with Grippy texture for enhanced ball control in all conditions.</p>
+
+                <div class="space-y-4 pt-4 border-t border-gray-800">
+                    <div>
+                        <label class="block text-sm text-gray-400 mb-2">Select Size (US)</label>
+                        <div class="flex flex-wrap gap-2">
+                            <button class="w-12 h-12 bg-gray-900 border border-gray-700 rounded-lg hover:border-green-500 hover:bg-green-600/20 transition-all">6</button>
+                            <button class="w-12 h-12 bg-gray-900 border border-gray-700 rounded-lg hover:border-green-500 hover:bg-green-600/20 transition-all">7</button>
+                            <button class="w-12 h-12 bg-gray-900 border border-gray-700 rounded-lg hover:border-green-500 hover:bg-green-600/20 transition-all">8</button>
+                            <button class="w-12 h-12 bg-gray-900 border-2 border-green-500 bg-green-600/20 rounded-lg">9</button>
+                            <button class="w-12 h-12 bg-gray-900 border border-gray-700 rounded-lg hover:border-green-500 hover:bg-green-600/20 transition-all">10</button>
+                            <button class="w-12 h-12 bg-gray-900 border border-gray-700 rounded-lg hover:border-green-500 hover:bg-green-600/20 transition-all">11</button>
+                            <button class="w-12 h-12 bg-gray-900 border border-gray-700 rounded-lg hover:border-green-500 hover:bg-green-600/20 transition-all">12</button>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm text-gray-400 mb-2">Color</label>
+                        <div class="flex gap-3">
+                            <button class="w-10 h-10 bg-white rounded-full border-2 border-green-500 ring-2 ring-green-500 ring-offset-2 ring-offset-black"></button>
+                            <button class="w-10 h-10 bg-black rounded-full border border-gray-600 hover:border-green-500 transition-colors"></button>
+                            <button class="w-10 h-10 bg-red-600 rounded-full border border-gray-600 hover:border-green-500 transition-colors"></button>
+                            <button class="w-10 h-10 bg-blue-600 rounded-full border border-gray-600 hover:border-green-500 transition-colors"></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex gap-4 pt-4">
+                    <button class="flex-1 bg-green-600 hover:bg-green-500 text-white py-4 rounded-xl font-bold text-lg transition-all hover:scale-[1.02]">Add to Cart</button>
+                    <button class="flex-1 bg-gray-800 hover:bg-gray-700 text-white py-4 rounded-xl font-bold text-lg border border-gray-700 hover:border-green-500 transition-all">Buy Now</button>
+                </div>
+
+                <div class="grid grid-cols-3 gap-4 pt-4">
+                    <div class="bg-gray-900 p-4 rounded-xl text-center border border-gray-800">
+                        <svg class="w-6 h-6 mx-auto text-green-500 mb-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 8h14M5 8a2 2 0 110-4h14a2 2 0 110 4M5 8v10a2 2 0 002 2h10a2 2 0 002-2V8m-9 4h4"></path></svg>
+                        <p class="text-xs text-gray-400">Free Shipping</p>
+                    </div>
+                    <div class="bg-gray-900 p-4 rounded-xl text-center border border-gray-800">
+                        <svg class="w-6 h-6 mx-auto text-green-500 mb-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path></svg>
+                        <p class="text-xs text-gray-400">30-Day Returns</p>
+                    </div>
+                    <div class="bg-gray-900 p-4 rounded-xl text-center border border-gray-800">
+                        <svg class="w-6 h-6 mx-auto text-green-500 mb-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+                        <p class="text-xs text-gray-400">Authentic</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-16 border-t border-gray-800 pt-12">
+            <div class="flex gap-8 mb-8 border-b border-gray-800">
+                <button class="text-green-500 border-b-2 border-green-500 pb-4 font-semibold">Description</button>
+                <button class="text-gray-400 hover:text-white pb-4 transition-colors">Specifications</button>
+                <button class="text-gray-400 hover:text-white pb-4 transition-colors">Reviews (124)</button>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">About This Product</h3>
+                    <p class="text-gray-400 mb-4">The Nike Phantom GT2 Club FG is designed for the modern game. Featuring an innovative grip texture across the upper, these boots provide exceptional ball control whether you're making precision passes or taking powerful shots.</p>
+                    <ul class="space-y-2 text-gray-400">
+                        <li class="flex items-center gap-2"><span class="text-green-500">✓</span> Synthetic upper with Grippy texture</li>
+                        <li class="flex items-center gap-2"><span class="text-green-500">✓</span> Firm Ground (FG) studs for natural grass</li>
+                        <li class="flex items-center gap-2"><span class="text-green-500">✓</span> Asymmetrical lacing for larger sweet spot</li>
+                        <li class="flex items-center gap-2"><span class="text-green-500">✓</span> Lightweight construction</li>
+                        <li class="flex items-center gap-2"><span class="text-green-500">✓</span> Durable outsole for long-lasting performance</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Customer Reviews</h3>
+                    <div class="space-y-4">
+                        <div class="bg-gray-900 p-4 rounded-xl border border-gray-800">
+                            <div class="flex items-center justify-between mb-2">
+                                <div class="flex items-center gap-2">
+                                    <div class="w-8 h-8 bg-green-600 rounded-full flex items-center justify-center text-sm font-bold">JD</div>
+                                    <span class="font-semibold">John D.</span>
+                                </div>
+                                <div class="flex text-yellow-400 text-sm">★★★★★</div>
+                            </div>
+                            <p class="text-gray-400 text-sm">Amazing boots! The grip is incredible and they feel super lightweight. Been playing in them for 3 months now and they're still in great condition.</p>
+                            <p class="text-gray-500 text-xs mt-2">Verified Purchase • 2 weeks ago</p>
+                        </div>
+
+                        <div class="bg-gray-900 p-4 rounded-xl border border-gray-800">
+                            <div class="flex items-center justify-between mb-2">
+                                <div class="flex items-center gap-2">
+                                    <div class="w-8 h-8 bg-blue-600 rounded-full flex items-center justify-center text-sm font-bold">MS</div>
+                                    <span class="font-semibold">Mike S.</span>
+                                </div>
+                                <div class="flex text-yellow-400 text-sm">★★★★☆</div>
+                            </div>
+                            <p class="text-gray-400 text-sm">Great quality for the price. Fits true to size and the studs are perfect for grass fields. Would recommend to anyone looking for affordable professional boots.</p>
+                            <p class="text-gray-500 text-xs mt-2">Verified Purchase • 1 month ago</p>
+                        </div>
+
+                        <div class="bg-gray-900 p-4 rounded-xl border border-gray-800">
+                            <div class="flex items-center justify-between mb-2">
+                                <div class="flex items-center gap-2">
+                                    <div class="w-8 h-8 bg-purple-600 rounded-full flex items-center justify-center text-sm font-bold">AK</div>
+                                    <span class="font-semibold">Alex K.</span>
+                                </div>
+                                <div class="flex text-yellow-400 text-sm">★★★★★</div>
+                            </div>
+                            <p class="text-gray-400 text-sm">Best boots I've ever owned. The ball control is next level and they're super comfortable even after long matches.</p>
+                            <p class="text-gray-500 text-xs mt-2">Verified Purchase • 3 weeks ago</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-16 border-t border-gray-800 pt-12">
+            <div class="flex justify-between items-center mb-8">
+                <h2 class="text-2xl font-bold">You May Also Like</h2>
+                <a href="#" class="text-green-500 hover:text-green-400 transition-colors">View All →</a>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-gray-900 rounded-xl overflow-hidden border border-gray-800 hover:border-green-500 transition-all group">
+                    <div class="relative">
+                        <div class="absolute top-3 left-3 bg-red-500 text-white text-xs font-bold px-2 py-1 rounded-full">-25%</div>
+                        <img src="./assests/Boots.png" alt="Adidas Boots" class="w-full h-40 object-cover group-hover:scale-110 transition-transform duration-300">
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold mb-1">Adidas X Speedportal</h3>
+                        <div class="flex text-yellow-400 text-sm mb-2">★★★★☆</div>
+                        <div class="flex items-center gap-2">
+                            <span class="text-green-500 font-bold">$149.99</span>
+                            <span class="text-gray-500 line-through text-sm">$199.99</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-gray-900 rounded-xl overflow-hidden border border-gray-800 hover:border-green-500 transition-all group">
+                    <div class="relative">
+                        <div class="absolute top-3 left-3 bg-red-500 text-white text-xs font-bold px-2 py-1 rounded-full">-40%</div>
+                        <img src="./assests/gloves.webp" alt="Goalkeeper Gloves" class="w-full h-40 object-cover group-hover:scale-110 transition-transform duration-300">
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold mb-1">Pro Goalkeeper Gloves</h3>
+                        <div class="flex text-yellow-400 text-sm mb-2">★★★★★</div>
+                        <div class="flex items-center gap-2">
+                            <span class="text-green-500 font-bold">$24.99</span>
+                            <span class="text-gray-500 line-through text-sm">$41.99</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-gray-900 rounded-xl overflow-hidden border border-gray-800 hover:border-green-500 transition-all group">
+                    <div class="relative">
+                        <div class="absolute top-3 left-3 bg-red-500 text-white text-xs font-bold px-2 py-1 rounded-full">-35%</div>
+                        <img src="./assests/shin-guards.webp" alt="Shin Guards" class="w-full h-40 object-cover group-hover:scale-110 transition-transform duration-300">
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold mb-1">Nike Shin Guards Pro</h3>
+                        <div class="flex text-yellow-400 text-sm mb-2">★★★★☆</div>
+                        <div class="flex items-center gap-2">
+                            <span class="text-green-500 font-bold">$19.99</span>
+                            <span class="text-gray-500 line-through text-sm">$30.99</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-gray-900 rounded-xl overflow-hidden border border-gray-800 hover:border-green-500 transition-all group">
+                    <div class="relative">
+                        <div class="absolute top-3 left-3 bg-green-500 text-white text-xs font-bold px-2 py-1 rounded-full">New</div>
+                        <img src="./assests/nike socks.jpg" alt="Nike Socks" class="w-full h-40 object-cover group-hover:scale-110 transition-transform duration-300">
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold mb-1">Nike Performance Socks</h3>
+                        <div class="flex text-yellow-400 text-sm mb-2">★★★★☆</div>
+                        <div class="flex items-center gap-2">
+                            <span class="text-green-500 font-bold">$14.99</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-gray-900 border-t border-gray-800 mt-16">
+        <div class="max-w-7xl mx-auto px-8 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="text-2xl font-bold flex mb-4">
+                        <span class="text-black">FK</span><span class="text-green-600">FootKit</span>
+                    </div>
+                    <p class="text-gray-400 text-sm">Your trusted source for premium football gear. Quality products from top brands.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Shop</h4>
+                    <ul class="space-y-2 text-gray-400 text-sm">
+                        <li><a href="#" class="hover:text-green-500">Jerseys</a></li>
+                        <li><a href="#" class="hover:text-green-500">Boots</a></li>
+                        <li><a href="#" class="hover:text-green-500">Equipment</a></li>
+                        <li><a href="#" class="hover:text-green-500">Sale</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Support</h4>
+                    <ul class="space-y-2 text-gray-400 text-sm">
+                        <li><a href="./contact.html" class="hover:text-green-500">Contact Us</a></li>
+                        <li><a href="./Info.html" class="hover:text-green-500">Shipping Info</a></li>
+                        <li><a href="#" class="hover:text-green-500">Returns</a></li>
+                        <li><a href="#" class="hover:text-green-500">FAQ</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Newsletter</h4>
+                    <p class="text-gray-400 text-sm mb-4">Get updates on new products and sales.</p>
+                    <div class="flex">
+                        <input type="email" placeholder="Your email" class="bg-gray-800 border border-gray-700 rounded-l-lg px-4 py-2 text-white text-sm flex-1 focus:outline-none focus:border-green-500">
+                        <button class="bg-green-600 hover:bg-green-500 px-4 py-2 rounded-r-lg font-semibold transition-colors">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-500 text-sm">
+                © 2026 FootKit. All rights reserved.
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
